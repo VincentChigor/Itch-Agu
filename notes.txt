@@ -1,0 +1,2 @@
+Each point represents a country.
+
